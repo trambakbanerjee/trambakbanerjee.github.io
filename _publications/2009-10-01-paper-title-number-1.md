@@ -57,6 +57,10 @@ author_profile: true
   <h3>Publications (*corresponding author)</h3>
   </section>
   <ol reversed>
+  <li>
+     <font size="3">Banerjee, T., Gang, B., & Li, T. (2027) <a href="https://trambakbanerjee.github.io/publications/" target="_blank">Nonparametric Sequential Goodness-of-Fit Testing under Heterogeneity.</a><br>
+     <i>Accepted at ICLR 2027.</i><br>  
+</li>
    <li>
      <font size="3">Banerjee, T., Gang, B., & He, J. (2026) <a href="https://academic.oup.com/biomet/advance-article-abstract/doi/10.1093/biomet/asaf080/8317438?redirectedFrom=fulltext" target="_blank">Harnessing The Collective Wisdom: Fusion Learning Using Decision Sequences From Diverse Sources.</a><br>
      <i>Biometrika, Volume 113, Issue 1, p.asaf080.</i> [<a href="https://arxiv.org/abs/2308.11026" target="_blank">PDF</a>, <a href="https://github.com/trambakbanerjee/IRT" target="_blank">Code</a></font>]<br>  
